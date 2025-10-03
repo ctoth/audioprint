@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "audioprint"
+version = "0.1.0"
+description = "Library that computes a perceptual hash (or fingerprint) for audio files."
+authors = ["Christopher Toth <q.alpha@gmail.com>"]
+license = "MIT"
+readme = "README.md"
+packages = [{ include = "audioprint" }]
+
+[tool.poetry.dependencies]
+python = "^3.9"
+audioread = "*"
+numpy = "*"
+scipy = "*"
+librosa = "*"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
