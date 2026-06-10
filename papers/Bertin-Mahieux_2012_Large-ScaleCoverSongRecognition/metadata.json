@@ -1,0 +1,17 @@
+{
+  "title": "Large-Scale Cover Song Recognition Using the 2D Fourier Transform Magnitude",
+  "authors": [
+    "Thierry Bertin-Mahieux",
+    "Daniel P. W. Ellis"
+  ],
+  "year": "2012",
+  "arxiv_id": null,
+  "doi": "10.7916/D8Z60ZBV",
+  "abstract": "Large-scale cover song recognition involves calculating item-to-item similarities that can accommodate differences in timing and tempo, rendering simple Euclidean measures unsuitable. Expensive solutions such as dynamic time warping do not scale to million of instances, making them inappropriate for commercial-scale applications. In this work, we transform a beat-synchronous chroma matrix with a 2D Fourier transform and show that the resulting representation has properties that fit the cover song recognition task. We can also apply PCA to efficiently scale comparisons. We report the best results to date on the largest available dataset of around 18,000 cover songs amid one million tracks, giving a mean average precision of 3.0%.",
+  "url": "https://www.semanticscholar.org/paper/eea588fdeb57cf4d615aad375630c5a5f0e2b20e",
+  "pdf_url": "https://ismir2012.ismir.net/event/papers/241_ISMIR_2012.pdf",
+  "bibtex": "@Article{Bertin-Mahieux2012LargeScaleCS,\n author = {Thierry Bertin-Mahieux and D. Ellis},\n booktitle = {International Society for Music Information Retrieval Conference},\n pages = {241-246},\n title = {Large-Scale Cover Song Recognition Using the 2D Fourier Transform Magnitude},\n year = {2012}\n}\n",
+  "venue": "International Society for Music Information Retrieval Conference",
+  "venue_type": "conference",
+  "pages": "241-246"
+}

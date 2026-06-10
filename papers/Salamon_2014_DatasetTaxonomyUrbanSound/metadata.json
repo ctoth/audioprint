@@ -1,0 +1,14 @@
+{
+  "title": "A Dataset and Taxonomy for Urban Sound Research",
+  "authors": [
+    "Justin Salamon",
+    "Christopher Jacoby",
+    "Juan Pablo Bello"
+  ],
+  "year": "2014",
+  "arxiv_id": null,
+  "doi": "10.1145/2647868.2655045",
+  "abstract": "The paper presents a source-oriented urban sound taxonomy, the UrbanSound dataset, and UrbanSound8K, then evaluates baseline MFCC classifiers to study duration, salience, and class-confusion effects.",
+  "url": "https://doi.org/10.1145/2647868.2655045",
+  "pdf_url": "http://www.justinsalamon.com/uploads/4/3/9/4/4394963/salamon_urbansound_acmmm14.pdf"
+}

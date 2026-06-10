@@ -1,0 +1,12 @@
+{
+  "title": "ESC: Dataset for Environmental Sound Classification",
+  "authors": [
+    "Karol J. Piczak"
+  ],
+  "year": "2015",
+  "arxiv_id": null,
+  "doi": "10.1145/2733373.2806390",
+  "abstract": "The paper introduces ESC-50, a balanced public dataset of 2,000 short environmental-sound clips across 50 classes, plus ESC-10 and ESC-US, and reports human and baseline classifier performance.",
+  "url": "https://doi.org/10.1145/2733373.2806390",
+  "pdf_url": "https://www.karolpiczak.com/papers/Piczak2015-ESC-Dataset.pdf"
+}

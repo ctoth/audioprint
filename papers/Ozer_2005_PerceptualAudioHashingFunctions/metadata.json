@@ -1,0 +1,15 @@
+{
+  "title": "Perceptual Audio Hashing Functions",
+  "authors": [
+    "Hamza Ozer",
+    "Bulent Sankur",
+    "Nasir Memon",
+    "Emin Anarim"
+  ],
+  "year": "2005",
+  "arxiv_id": null,
+  "doi": "10.1155/ASP.2005.1780",
+  "abstract": "Perceptual hash functions provide a tool for fast and reliable identification of content. We present new audio hash functions based on summarization of the time-frequency spectral characteristics of an audio document. The proposed hash functions are based on the periodicity series of the fundamental frequency or on singular-value description of the cepstral frequencies. They are found, on one hand, to perform very satisfactorily in identification and verification tests, and on the other hand, to be very resilient to a large variety of attacks. Moreover, we address the issue of security of hashes and propose a keying technique, and thereby a key-dependent hash function.",
+  "url": "https://doi.org/10.1155/ASP.2005.1780",
+  "pdf_url": "https://link.springer.com/content/pdf/10.1155/ASP.2005.1780.pdf"
+}

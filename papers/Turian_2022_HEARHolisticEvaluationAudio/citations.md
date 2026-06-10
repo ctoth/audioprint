@@ -1,0 +1,113 @@
+# Citations
+
+## Reference List
+
+Reference section read from page images p.12-p.21. Compact inventory:
+
+- Shahin Amiriparian et al. Snore Sound Classification Using Image-based Deep Spectrum Features. INTERSPEECH, 2017.
+- Akshay Anantapadmanabhan et al. Modal analysis and transcription of strokes of the Mridangam using non-negative matrix factorization. ICASSP, 2013.
+- Joakim Andén and Stéphane Mallat. Deep Scattering Spectrum. IEEE Transactions on Signal Processing, 2014.
+- Relja Arandjelovic and Andrew Zisserman. Look, listen and learn. ICCV, 2017.
+- Yusuf Aytar, Carl Vondrick, and Antonio Torralba. SoundNet: Learning sound representations from unlabeled video. NeurIPS, 2016.
+- Alexei Baevski. Feature extraction from best checkpoints of wav2vec2.0 model, GitHub comment, 2020.
+- Alexei Baevski et al. wav2vec 2.0: A Framework for Self-Supervised Learning of Speech Representations. NeurIPS, 2020.
+- Adrien Bardes, Jean Ponce, and Yann LeCun. VICReg: Variance-Invariance-Covariance Regularization for Self-Supervised Learning. ICLR, 2022.
+- Yoshua Bengio, Réjean Ducharme, and Pascal Vincent. A Neural Probabilistic Language Model. NeurIPS, 2001.
+- Tom B. Brown et al. Language models are few-shot learners. NeurIPS, 2020.
+- Houwei Cao et al. CREMA-D: Crowd-sourced Emotional Multimodal Actors Dataset. IEEE Transactions on Affective Computing, 2014.
+- Andrew N. Carr et al. Self-Supervised Learning of Audio Representations From Permutations With Differentiable Ranking. IEEE Signal Processing Letters, 2021.
+- Honglie Chen et al. VGGSound: A Large-scale Audio-Visual Dataset. ICASSP, 2020.
+- Ting Chen et al. A Simple Framework for Contrastive Learning of Visual Representations. ICML, 2020.
+- Xinlei Chen and Kaiming He. Exploring Simple Siamese Representation Learning. CVPR, 2021.
+- Kin Wai Cheuk et al. Revisiting Onsets and Frames Model with Additive Attention. IJCNN, 2021.
+- Sumit Chopra, Raia Hadsell, and Yann LeCun. Learning a similarity metric discriminatively, with application to face verification. CVPR, 2005.
+- Ronan Collobert et al. Natural language processing almost from scratch. JMLR, 2011.
+- Seth Cooper and Steven Shaw. Gunshots recorded in an open field using iPod Touch devices. Dryad, 2020.
+- Jason Cramer et al. Look, Listen, and Learn More: Design Choices for Deep Audio Embeddings. ICASSP, 2019.
+- Steven Davis and Paul Mermelstein. Comparison of parametric representations for monosyllabic word recognition in continuously spoken sentences. IEEE TASSP, 1980.
+- Jia Deng et al. ImageNet: A large-scale hierarchical image database. CVPR, 2009.
+- Jacob Devlin et al. BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding. NAACL-HLT, 2019.
+- Jay DeYoung et al. ERASER: A Benchmark to Evaluate Rationalized NLP Models. ACL, 2020.
+- J. Stephen Downie et al. Ten years of MIREX: reflections, challenges and opportunities. ISMIR, 2014.
+- Gasser Elbanna et al. BYOL-S: Learning self-supervised speech representations by bootstrapping. HEAR/PMLR, 2022.
+- Jesse Engel et al. DDSP: Differentiable Digital Signal Processing. ICLR, 2020.
+- Jesse H. Engel et al. Neural Audio Synthesis of Musical Notes with WaveNet Autoencoders. ICML, 2017.
+- Eduardo Fonseca et al. FSD50K: an Open Dataset of Human-Labeled Sound Events. arXiv, 2020.
+- Eduardo Fonseca et al. Improving sound event classification by increasing shift invariance in convolutional neural networks. arXiv, 2021.
+- Eduardo Fonseca et al. Unsupervised contrastive learning of sound event representations. ICASSP, 2021.
+- Jort F. Gemmeke et al. Audio Set: An ontology and human-labeled dataset for audio events. ICASSP, 2017.
+- Xavier Glorot and Yoshua Bengio. Understanding the difficulty of training deep feedforward neural networks. AISTATS, 2010.
+- Yuan Gong et al. AST: Audio Spectrogram Transformer. INTERSPEECH, 2021.
+- Yuan Gong et al. PSLA: Improving Audio Tagging With Pretraining, Sampling, Labeling, and Aggregation. IEEE/ACM TASLP, 2021.
+- Alicja Gosiewska et al. Interpretable Meta-Measure for Model Performance. arXiv, 2020.
+- Priya Goyal et al. Scaling and Benchmarking Self-Supervised Visual Representation Learning. ICCV, 2019.
+- Priya Goyal et al. Vision models are more robust and fair when pretrained on uncurated images without supervision. arXiv, 2022.
+- Jean-Bastien Grill et al. Bootstrap Your Own Latent. NeurIPS, 2020.
+- Curtis Hawthorne et al. Onsets and Frames: Dual-Objective Piano Transcription. ISMIR, 2018.
+- Curtis Hawthorne et al. Enabling Factorized Piano Music Modeling and Generation with the MAESTRO Dataset. ICLR, 2019.
+- Shawn Hershey et al. CNN Architectures for Large-Scale Audio Classification. ICASSP, 2017.
+- Andrew G. Howard et al. MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications. arXiv, 2017.
+- Wei-Ning Hsu et al. HuBERT: Self-Supervised Speech Representation Learning by Masked Prediction of Hidden Units. IEEE/ACM TASLP, 2021.
+- Nal Kalchbrenner et al. Efficient neural audio synthesis. ICML, 2018.
+- Rainer Kelz et al. On the Potential of Simple Framewise Approaches to Piano Transcription. ISMIR, 2016.
+- Bongjun Kim et al. Vocal imitation set. DCASE Workshop, 2018.
+- Jong Wook Kim et al. CREPE: A Convolutional Representation for Pitch Estimation. ICASSP, 2018.
+- Alexander Kolesnikov et al. An image is worth 16x16 words: Transformers for image recognition at scale. ICLR, 2021.
+- Qiuqiang Kong et al. PANNs: Large-Scale Pretrained Audio Neural Networks for Audio Pattern Recognition. IEEE/ACM TASLP, 2020.
+- Khaled Koutini et al. Efficient Training of Audio Transformers with Patchout. arXiv, 2021.
+- Kushal Lakhotia et al. On Generative Spoken Language Modeling from Raw Audio. TACL, 2021.
+- Hanxiao Liu et al. Pay Attention to MLPs. NeurIPS, 2021.
+- Beth Logan. Mel frequency cepstral coefficients for music modeling. ISMIR, 2000.
+- Soroush Mehri et al. SampleRNN: An Unconditional End-to-End Neural Audio Generation Model. ICLR, 2017.
+- Annamaria Mesaros et al. Metrics for polyphonic sound event detection. Applied Sciences, 2016.
+- Annamaria Mesaros et al. Detection and classification of acoustic scenes and events: Outcome of the DCASE 2016 challenge. IEEE/ACM TASLP, 2017/2018.
+- Mashrur M. Morshed et al. Learning Audio Representations With MLPs. HEAR/PMLR, 2022.
+- Daisuke Niizumi et al. BYOL for Audio: Self-Supervised Learning for General-Purpose Audio Representation. IJCNN, 2021.
+- Inês Nolasco et al. Audio-based Identification of Beehive States. ICASSP, 2019.
+- Mehdi Noroozi and Paolo Favaro. Unsupervised learning of visual representations by solving jigsaw puzzles. ECCV, 2016.
+- Vassil Panayotov et al. LibriSpeech: An ASR corpus based on public domain audio books. ICASSP, 2015.
+- Santiago Pascual et al. Learning Problem-Agnostic Speech Representations from Multiple Self-Supervised Tasks. INTERSPEECH, 2019.
+- Karol J. Piczak. ESC: Dataset for Environmental Sound Classification. ACM Multimedia, 2015.
+- Jordi Pons and Xavier Serra. Randomly Weighted CNNs for Music Audio Classification. ICASSP, 2019.
+- Alec Radford et al. Learning Transferable Visual Models From Natural Language Supervision. ICML, 2021.
+- Benjamin Recht et al. Do CIFAR-10 Classifiers Generalize to CIFAR-10? arXiv, 2018.
+- Aaqib Saeed et al. Contrastive learning of general-purpose audio representations. ICASSP, 2021.
+- Justin Salamon and Juan Pablo Bello. Deep convolutional neural networks and data augmentation for environmental sound classification. IEEE Signal Processing Letters, 2017.
+- Andrew M. Saxe et al. On Random Weights and Unsupervised Feature Learning. ICML, 2011.
+- Steffen Schneider et al. wav2vec: Unsupervised Pre-Training for Speech Recognition. INTERSPEECH, 2019.
+- Christian Schörkhuber and Anssi Klapuri. Constant-Q transform toolbox for music processing. SMC, 2010.
+- Björn Schuller et al. The INTERSPEECH 2013 Computational Paralinguistics Challenge: A Brief Review. SLTC Newsletter, 2013.
+- Joel Shor et al. Towards Learning a Universal Non-Semantic Representation of Speech. INTERSPEECH, 2020.
+- Fabian-Robert Stöter et al. Classification vs. Regression in Supervised Learning for Single Channel Speaker Count Estimation. ICASSP, 2018.
+- Fabian-Robert Stöter et al. LibriCount, a dataset for speaker count estimation. Zenodo, 2018.
+- Bob L. Sturm. The GTZAN dataset: Its contents, its faults, their effects on evaluation, and its future use. arXiv, 2013.
+- Mingxing Tan and Quoc V. Le. EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks. ICML, 2019.
+- Mi Tian et al. A study of instrument-wise onset detection in Beijing Opera percussion ensembles. ICASSP, 2014.
+- Yonglong Tian et al. What Makes for Good Views for Contrastive Learning? NeurIPS, 2020.
+- Ilya Tolstikhin et al. Pay Attention to MLPs. NeurIPS, 2021.
+- George Trigeorgis et al. Adieu Features? End-to-End Speech Emotion Recognition using a Deep Convolutional Recurrent Network. ICASSP, 2016.
+- Joseph Turian et al. Word Representations: A Simple and General Method for Semi-Supervised Learning. ACL, 2010.
+- George Tzanetakis and Perry Cook. Musical genre classification of audio signals. IEEE Transactions on Speech and Audio Processing, 2002.
+- Jörgen Valk and Tanel Alumäe. VOXLINGUA107: A Dataset for Spoken Language Recognition. SLT, 2021.
+- Aaron van den Oord et al. WaveNet: A Generative Model for Raw Audio. ISCA Speech Synthesis Workshop, 2016.
+- Alex Wang et al. SuperGLUE: A stickier benchmark for general-purpose language understanding systems. NeurIPS, 2019.
+- Alex Wang et al. GLUE: A Multi-Task Benchmark and Analysis Platform for Natural Language Understanding. ICLR, 2019.
+- Changhan Wang et al. VoxPopuli: A Large-Scale Multilingual Speech Corpus. ACL/IJCNLP, 2021.
+- Luyu Wang and Aaron van den Oord. Multi-Format Contrastive Learning of Audio Representations. arXiv, 2021.
+- Luyu Wang et al. Multimodal Self-Supervised Learning of General Audio Representations. arXiv, 2021.
+- Luyu Wang et al. Towards Learning Universal Audio Representations. arXiv, 2021.
+- Pete Warden. Speech Commands: A Dataset for Limited-Vocabulary Speech Recognition. arXiv, 2018.
+- Ho-Hsiang Wu et al. Wav2CLIP: Learning robust audio representations from CLIP. ICASSP, 2022.
+- Tung-Yu Wu et al. The ability of self-supervised speech models for audio representations. HEAR/PMLR, 2022.
+- Shu-Wen Yang et al. SUPERB: Speech Processing Universal PERformance Benchmark. INTERSPEECH, 2021.
+- Jure Zbontar et al. Barlow Twins: Self-Supervised Learning via Redundancy Reduction. ICML, 2021.
+- Neil Zeghidour et al. LEAF: A Learnable Frontend for Audio Classification. ICLR, 2021.
+- Xiaohua Zhai et al. A Large-scale Study of Representation Learning with the Visual Task Adaptation Benchmark. arXiv, 2019.
+
+## Key Citations for Follow-up
+
+- Cramer et al. Look, Listen, and Learn More: direct audio embedding design precedent used in HEAR model context.
+- Gemmeke et al. Audio Set: important pretraining dataset behind many evaluated broad-domain models.
+- Kong et al. PANNs and Gong et al. PaSST/PSLA: strong AudioSet-style embedding baselines relevant to audioprint reranking.
+- Kim et al. CREPE and Hawthorne et al. MAESTRO/Onsets and Frames: pitch/transcription families where semantic models are not enough.
+- Sturm on GTZAN faults: important caution for music-genre evaluation leakage and split design.

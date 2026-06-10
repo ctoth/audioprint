@@ -1,0 +1,15 @@
+{
+  "title": "A Review of Audio Fingerprinting",
+  "authors": [
+    "Pedro Cano",
+    "Eloi Batlle",
+    "Ton Kalker",
+    "Jaap Haitsma"
+  ],
+  "year": "2005",
+  "arxiv_id": null,
+  "doi": "10.1007/s11265-005-4151-3",
+  "abstract": "An audio fingerprint is a compact content-based signature that summarizes an audio recording. Audio Fingerprinting technologies have attracted attention since they allow the identification of audio independently of its format and without the need of meta-data or watermark embedding. Other uses of fingerprinting include: integrity verification, watermark support and content-based audio retrieval. The different approaches to fingerprinting have been described with different rationales and terminology: Pattern matching, Multimedia (Music) Information Retrieval or Cryptography (Robust Hashing). In this paper, we review different techniques describing its functional blocks as parts of a common, unified framework.",
+  "url": "https://link.springer.com/article/10.1007/s11265-005-4151-3",
+  "pdf_url": "https://sci-hub.st/storage/2024/803/dda98922ccb10df1a1c0d5a62e592a3e/cano2005.pdf"
+}

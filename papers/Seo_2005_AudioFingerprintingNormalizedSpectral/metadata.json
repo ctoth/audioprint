@@ -1,0 +1,17 @@
+{
+  "title": "Audio fingerprinting based on normalized spectral subband centroids",
+  "authors": [
+    "Jin S. Seo",
+    "Minho Jin",
+    "Sunil Lee",
+    "Dalwon Jang",
+    "Seungjae Lee",
+    "Chang D. Yoo"
+  ],
+  "year": "2005",
+  "arxiv_id": null,
+  "doi": "10.1109/ICASSP.2005.1415684",
+  "abstract": "This paper proposes an audio fingerprinting method based on normalized spectral subband centroids and reports reliability and robustness across common audio processing steps.",
+  "url": "https://pure.kaist.ac.kr/en/publications/audio-fingerprinting-based-on-normalized-spectral-subband-centroi/",
+  "pdf_url": "https://web.archive.org/web/20210418080945if_/https://slsp.kaist.ac.kr/paperdata/Audio_Fingerprinting_Based_on.pdf"
+}

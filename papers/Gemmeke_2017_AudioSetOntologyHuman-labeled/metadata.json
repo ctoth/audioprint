@@ -1,0 +1,19 @@
+{
+  "title": "Audio Set: An Ontology and Human-Labeled Dataset for Audio Events",
+  "authors": [
+    "Jort F. Gemmeke",
+    "Daniel P. W. Ellis",
+    "Dylan Freedman",
+    "Aren Jansen",
+    "Wade Lawrence",
+    "R. Channing Moore",
+    "Manoj Plakal",
+    "Marvin Ritter"
+  ],
+  "year": "2017",
+  "arxiv_id": null,
+  "doi": "10.1109/ICASSP.2017.7952261",
+  "abstract": "This paper describes Audio Set, a large-scale ontology and human-labeled YouTube segment dataset for audio event recognition, with 632 ontology classes and 1,789,621 labeled 10-second segments.",
+  "url": "https://research.google.com/pubs/pub45857.html",
+  "pdf_url": "https://research.google.com/pubs/archive/45857.pdf"
+}

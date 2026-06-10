@@ -1,0 +1,16 @@
+{
+  "title": "A Novel Audio Fingerprinting Method Robust to Time Scale Modification and Pitch Shifting",
+  "authors": [
+    "Bilei Zhu",
+    "Wei Li",
+    "Zhurong Wang",
+    "Xiangyang Xue"
+  ],
+  "year": "2010",
+  "arxiv_id": null,
+  "doi": "10.1145/1873951.1874130",
+  "abstract": "A novel audio fingerprinting method that is highly robust to Time Scale Modification (TSM) and pitch shifting is proposed. Instead of simply employing spectral or tempo-related features, our system is based on computer-vision techniques. We transform each 1-D audio signal into a 2-D image and treat TSM and pitch shifting of the audio signal as stretch and translation of the corresponding image. Robust local descriptors are extracted from the image and matched against those of the reference audio signals. Experimental results show that our system is highly robust to various audio distortions, including the challenging TSM and pitch shifting.",
+  "url": "https://dl.acm.org/doi/10.1145/1873951.1874130",
+  "pdf_url": "https://sci-hub.st/storage/2024/4361/90f84a44944575fd5eed024609b8157d/zhu2010.pdf",
+  "venue": "Proceedings of the 18th ACM International Conference on Multimedia"
+}

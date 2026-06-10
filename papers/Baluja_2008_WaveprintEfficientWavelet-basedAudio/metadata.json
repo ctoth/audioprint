@@ -1,0 +1,13 @@
+{
+  "title": "Waveprint: Efficient wavelet-based audio fingerprinting",
+  "authors": [
+    "Shumeet Baluja",
+    "Michele Covell"
+  ],
+  "year": "2008",
+  "arxiv_id": null,
+  "doi": "10.1016/j.patcog.2008.05.006",
+  "abstract": "In this paper, we introduce Waveprint, a novel method for audio identification. Waveprint uses a combination of computer-vision techniques and large-scale-data-stream processing algorithms to create compact fingerprints of audio data that can be efficiently matched. The resulting system has excellent identification capabilities for small snippets of audio that have been degraded in a variety of manners, including competing noise, poor recording quality, and cell-phone playback. We explicitly measure the tradeoffs between performance, memory usage, and computation through extensive experimentation.",
+  "url": "https://doi.org/10.1016/j.patcog.2008.05.006",
+  "pdf_url": "https://research.google.com/pubs/archive/32685.pdf"
+}

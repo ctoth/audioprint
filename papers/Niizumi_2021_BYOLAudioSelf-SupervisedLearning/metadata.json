@@ -1,0 +1,16 @@
+{
+  "title": "BYOL for Audio: Self-Supervised Learning for General-Purpose Audio Representation",
+  "authors": [
+    "Daisuke Niizumi",
+    "Daiki Takeuchi",
+    "Yasunori Ohishi",
+    "Noboru Harada",
+    "Kunio Kashino"
+  ],
+  "year": "2021",
+  "arxiv_id": "2103.06695",
+  "doi": "10.1109/IJCNN52387.2021.9534474",
+  "abstract": "Inspired by the recent progress in self-supervised learning for computer vision that generates supervision using data augmentations, we explore a new general-purpose audio representation learning approach. We propose learning general-purpose audio representation from a single audio segment without expecting relationships between different time segments of audio samples. To implement this principle, we introduce Bootstrap Your Own Latent (BYOL) for Audio (BYOL-A, pronounced \"viola\"), an audio self-supervised learning method based on BYOL for learning general-purpose audio representation. Unlike most previous audio self-supervised learning methods that rely on agreement of vicinity audio segments or disagreement of remote ones, BYOL-A creates contrasts in an augmented audio segment pair derived from a single audio segment. With a combination of normalization and augmentation techniques, BYOL-A achieves state-of-the-art results in various downstream tasks. Extensive ablation studies also clarified the contribution of each component and their combinations.",
+  "url": "http://arxiv.org/abs/2103.06695v2",
+  "pdf_url": "https://arxiv.org/pdf/2103.06695v2"
+}

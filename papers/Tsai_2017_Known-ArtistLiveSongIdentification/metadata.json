@@ -1,0 +1,18 @@
+{
+  "title": "Known-Artist Live Song Identification Using Audio Hashprints",
+  "authors": [
+    "T. Tsai",
+    "Thomas Prätzlich",
+    "Meinard Müller"
+  ],
+  "year": "2017",
+  "doi": "10.1109/TMM.2017.2669864",
+  "abstract": "The goal of live song identification is to allow concertgoers to identify a live performance by recording a few seconds of the performance on their cell phone. This article proposes a multi-step approach to address this problem for popular bands. In the first step, GPS data is used to associate the audio query with a concert in order to infer who the musical artist is. This reduces the search space to a dataset containing the artist's studio recordings. In the next step, the known-artist search is solved by representing the audio as a sequence of binary codes called hashprints, which can be efficiently matched against the database using a two-stage cross-correlation approach. The hashprint representation is derived from a set of spectro-temporal filters that are learned in an unsupervised, artist-specific manner. On the Gracenote live song identification benchmark, the proposed system outperforms five other baseline systems and improves the mean reciprocal rank of the previous state-of-the-art from .68 to .79, while simultaneously reducing the average runtime per query from 10 seconds to 0.9 seconds. We conduct extensive analyses of major factors affecting system performance.",
+  "url": "https://www.semanticscholar.org/paper/64146675a55a46b7fa603c0da4cc174507c3c593",
+  "pdf_url": "https://pages.hmc.edu/ttsai/assets/LiveSongID_TMM17.pdf",
+  "bibtex": "@Article{Tsai2017KnownArtistLS,\n author = {T. Tsai and Thomas Prätzlich and Meinard Müller},\n booktitle = {IEEE transactions on multimedia},\n journal = {IEEE Transactions on Multimedia},\n pages = {1569-1582},\n title = {Known-Artist Live Song Identification Using Audio Hashprints},\n volume = {19},\n year = {2017}\n}\n",
+  "venue": "IEEE transactions on multimedia",
+  "venue_type": "journal",
+  "volume": "19",
+  "pages": "1569-1582"
+}

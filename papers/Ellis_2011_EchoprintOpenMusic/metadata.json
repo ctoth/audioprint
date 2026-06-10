@@ -1,0 +1,14 @@
+{
+  "title": "Echoprint: An Open Music Identification Service",
+  "authors": [
+    "Daniel P. W. Ellis",
+    "Brian Whitman",
+    "Alastair Porter"
+  ],
+  "year": "2011",
+  "arxiv_id": null,
+  "doi": "10.7916/D8W09G8W",
+  "abstract": "We discuss Echoprint, an open source and open data music identification service available to anyone. Echoprint is efficient and speedy and works by generating dozens of hashes a second from input audio (microphone or files) and then matching those hashes in a large scale inverted index for queries. We discuss the signal code generator and the server component.",
+  "url": "https://doi.org/10.7916/D8W09G8W",
+  "pdf_url": "https://www.ee.columbia.edu/~dpwe/pubs/EllisWP11-echoprint.pdf"
+}

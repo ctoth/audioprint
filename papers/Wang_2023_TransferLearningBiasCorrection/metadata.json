@@ -1,0 +1,14 @@
+{
+  "title": "Transfer Learning and Bias Correction with Pre-trained Audio Embeddings",
+  "authors": [
+    "Changhong Wang",
+    "Gael Richard",
+    "Brian McFee"
+  ],
+  "year": "2023",
+  "arxiv_id": "2307.10834",
+  "doi": null,
+  "abstract": "This paper investigates bias propagation in pre-trained audio representations for instrument recognition, evaluates VGGish, OpenL3, and YAMNet across IRMAS and OpenMIC-2018, and proposes post-processing bias-correction strategies that project embeddings away from dataset- and genre-separating directions.",
+  "url": "https://arxiv.org/abs/2307.10834",
+  "pdf_url": "https://arxiv.org/pdf/2307.10834"
+}

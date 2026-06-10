@@ -1,0 +1,13 @@
+{
+  "title": "AudioPrint: An Efficient Audio Fingerprint System Based on a Novel Cost-Less Synchronization Scheme",
+  "authors": [
+    "Mathieu Ramona",
+    "Geoffroy Peeters"
+  ],
+  "year": "2013",
+  "arxiv_id": null,
+  "doi": null,
+  "abstract": "This paper presents the latest improvements on AudioPrint: the IRCAM audio fingerprint system. Cosine filters are introduced in the short-term spectral analysis, in order to compensate the effect of pitch shifting, and a simple solution is proposed for the determination of the frame positions, robust to audio degradations, with nearly no additional cost. We then show that both contributions significantly improve the AudioPrint system, with evaluations both on a free corpus, made publicly available, and a real-world corpus of broadcast radio streams.",
+  "url": "https://recherche.ircam.fr/anasyn/peeters/ARTICLES/Ramona_2013_ICASSP_AudioPrint.pdf",
+  "pdf_url": "https://recherche.ircam.fr/anasyn/peeters/ARTICLES/Ramona_2013_ICASSP_AudioPrint.pdf"
+}

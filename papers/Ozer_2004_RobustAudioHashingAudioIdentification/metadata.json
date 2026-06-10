@@ -1,0 +1,14 @@
+{
+  "title": "Robust Audio Hashing for Audio Identification",
+  "authors": [
+    "Hamza Ozer",
+    "Bulent Sankur",
+    "Nasir Memon"
+  ],
+  "year": "2004",
+  "arxiv_id": null,
+  "doi": null,
+  "abstract": "We propose and evaluate three new perceptual audio hash functions. These hash functions are based on a concise description of the time-frequency characteristics. This information can be extracted from the time series of frame-by-frame fundamental period or from the singular value decomposition of the mel frequency cepstral parameters. Experiments show that the proposed perceptual hash functions are both robust and unique.",
+  "url": "https://www.eurasip.org/Proceedings/Eusipco/Eusipco2004/defevent/papers/cr1091.pdf",
+  "pdf_url": "https://www.eurasip.org/Proceedings/Eusipco/Eusipco2004/defevent/papers/cr1091.pdf"
+}
